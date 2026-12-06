@@ -1,0 +1,25 @@
+# Verificar: enlaces e imágenes relativos del perfil de la organización, y ningún enlace con IP (tools/verificar.py).
+# El repo es público: corre en runners de GitHub, con GITHUB_TOKEN en sólo lectura y sin secretos.
+name: Verificar
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verificar-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verificar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/verificar.py

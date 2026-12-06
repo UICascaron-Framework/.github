@@ -2,14 +2,14 @@
 
 Framework .NET MAUI para apps que trabajan sin red. Un contenedor nativo estable carga pantallas Blazor WebAssembly que se publican firmadas y se actualizan por OTA, sin pasar por la tienda. Lo que se hace sin red se guarda localmente y se envía cuando vuelve la conexión.
 
-> El framework se está separando de la guía de estudio donde nació. El código y la guía se abren en [UICascaron](https://github.com/UICascaron-Framework/UICascaron) cuando termine ese corte.
+> El código y la guía están en [UICascaron](https://github.com/UICascaron-Framework/UICascaron). El corte que separa el framework de la guía de estudio donde nació está en curso.
 
 ## Repositorios
 
 | Repositorio | Qué es |
 |---|---|
 | [UICascaron](https://github.com/UICascaron-Framework/UICascaron) | El framework: contenedor nativo, cliente del puente, motor de definiciones, herramientas de firma y publicación, y una PoC mínima |
-| UICascaron.Documentacion (privado) | Expedientes, reportes de los ejemplos e indexado |
+| [UICascaron.Documentacion](https://github.com/UICascaron-Framework/UICascaron.Documentacion) | Expedientes, reportes de los ejemplos, bitácoras e indexado |
 
 ## Ejemplos
 
@@ -17,7 +17,7 @@ Cada ejemplo simula un producto construido con el framework. Tiene un repositori
 
 | Ejemplo | Estado |
 |---|---|
-| EncuestaMovilidadUrbana: encuesta de movilidad urbana con trabajo sin red | Por empezar |
+| [EncuestaMovilidadUrbana](https://github.com/UICascaron-Framework/EncuestaMovilidadUrbana): encuesta de movilidad urbana con trabajo sin red | Fase Previa: requisitos a la firma del PO |
 | RelevamientoVial: relevamiento de tramos viales con foto, audio y GPS | Después de la encuesta |
 
 ## Cobertura
