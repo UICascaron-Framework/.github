@@ -1,5 +1,7 @@
 # Verificar: enlaces e imágenes relativos del perfil de la organización, y ningún enlace con IP (tools/verificar.py).
-# El repo es público: corre en runners de GitHub, con GITHUB_TOKEN en sólo lectura y sin secretos.
+# Mientras el repo sea privado corre en el runner propio de la organización (ci-hdcm): en privados, los runners de
+# GitHub no arrancan por facturación. Al pasar a público vuelve a un runner de GitHub (ubuntu-24.04): un PR desde un
+# fork no puede correr en un runner propio. Siempre con GITHUB_TOKEN en sólo lectura y sin secretos.
 name: Verificar
 
 on:
@@ -16,7 +18,7 @@ concurrency:
 
 jobs:
   verificar:
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, ci-hdcm]
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
