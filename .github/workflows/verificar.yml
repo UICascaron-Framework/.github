@@ -1,4 +1,5 @@
-# Verificar: enlaces e imágenes relativos del perfil de la organización, y ningún enlace con IP (tools/verificar.py).
+# Verificar: enlaces e imágenes del perfil de la organización, SVG sin scripts ni recursos externos y ningún enlace con IP
+# (tools/verificar.py); los banners iguales a lo que genera tools/banner.py.
 # El repo es público: corre en un runner de GitHub (un PR desde un fork no puede correr en el runner propio),
 # con GITHUB_TOKEN en sólo lectura y sin secretos.
 name: Verificar
@@ -24,3 +25,4 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 tools/verificar.py
+      - run: python3 tools/banner.py --revisar

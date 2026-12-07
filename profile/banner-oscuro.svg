@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-labelledby="t d">
+  <title id="t">UICascaron</title>
+  <desc id="d">Framework .NET MAUI para apps que trabajan sin red. Un teléfono con una pantalla, un paquete firmado que llega por actualización y el aviso de trabajo sin red.</desc>
+  <rect x="1" y="1" width="1278" height="298" rx="16" fill="#171717" stroke="#2E2E2E" stroke-width="2"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- paquete firmado que llega por OTA -->
+    <rect x="44" y="52" width="68" height="68" rx="14" fill="#3A2418" stroke="#F0A27A" stroke-width="3"/>
+    <circle cx="78" cy="86" r="17" fill="none" stroke="#F0A27A" stroke-width="3"/>
+    <path d="M70 86 l6 6 l11 -12" fill="none" stroke="#F0A27A" stroke-width="3"/>
+    <path d="M118 86 C 134 86, 134 118, 150 118" fill="none" stroke="#F0A27A" stroke-width="3" stroke-dasharray="6 6"/>
+    <path d="M143 111 l8 7 l-8 7" fill="none" stroke="#F0A27A" stroke-width="3"/>
+    <!-- sin red -->
+    <circle cx="78" cy="236" r="4" fill="#A3A3A3"/>
+    <path d="M64 222 a 20 20 0 0 1 28 0" fill="none" stroke="#A3A3A3" stroke-width="3"/>
+    <path d="M54 211 a 34 34 0 0 1 48 0" fill="none" stroke="#A3A3A3" stroke-width="3"/>
+    <path d="M56 196 L 100 244" fill="none" stroke="#F0A27A" stroke-width="3"/>
+    <!-- el contenedor nativo y su pantalla -->
+    <rect x="160" y="36" width="140" height="228" rx="24" fill="#262626" stroke="#F5F5F5" stroke-width="5"/>
+    <path d="M214 54 h32" stroke="#404040" stroke-width="4"/>
+    <rect x="178" y="70" width="104" height="24" rx="7" fill="#F0A27A"/>
+    <rect x="178" y="106" width="104" height="10" rx="5" fill="#404040"/>
+    <rect x="178" y="126" width="78" height="10" rx="5" fill="#404040"/>
+    <rect x="178" y="146" width="92" height="10" rx="5" fill="#404040"/>
+    <rect x="178" y="170" width="104" height="50" rx="9" fill="#3A2418" stroke="#F0A27A" stroke-width="2"/>
+    <path d="M192 195 l7 7 l13 -14" fill="none" stroke="#F0A27A" stroke-width="3"/>
+    <rect x="222" y="190" width="46" height="9" rx="4.5" fill="#F0A27A" opacity="0.55"/>
+    <path d="M216 246 h28" stroke="#404040" stroke-width="4"/>
+  </g>
+  <g font-family="'Segoe UI', system-ui, -apple-system, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif">
+    <text x="356" y="128" font-size="72" font-weight="700" fill="#F5F5F5">UICascaron</text>
+    <rect x="360" y="148" width="96" height="6" rx="3" fill="#F0A27A"/>
+    <text x="360" y="198" font-size="28" fill="#A3A3A3">Framework .NET MAUI para apps que trabajan sin red</text>
+    <rect x="360" y="226" width="214" height="40" rx="20" fill="none" stroke="#F0A27A" stroke-width="2"/><text x="467" y="253" text-anchor="middle" font-size="20" fill="#F0A27A">Contenedor nativo</text>
+    <rect x="590" y="226" width="312" height="40" rx="20" fill="none" stroke="#F0A27A" stroke-width="2"/><text x="746" y="253" text-anchor="middle" font-size="20" fill="#F0A27A">Blazor WebAssembly firmado</text>
+    <rect x="918" y="226" width="206" height="40" rx="20" fill="none" stroke="#F0A27A" stroke-width="2"/><text x="1021" y="253" text-anchor="middle" font-size="20" fill="#F0A27A">Actualización OTA</text>
+  </g>
+</svg>
